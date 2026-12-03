@@ -1,6 +1,6 @@
 # Aaron Elzie · Portfolio
 
-Personal site for Aaron Elzie: data center operations, network operations and cloud infrastructure.
+Personal site for Aaron Elzie: ML infrastructure, networking and cloud.
 
 Plain HTML, CSS and a little JavaScript. No build step.
 
