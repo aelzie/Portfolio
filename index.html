@@ -1,160 +1,282 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <meta charset="utf-8"/>
-    <title>Protfolio</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aaron Elzie · Data Center &amp; Cloud Infrastructure</title>
+  <meta name="description" content="Aaron Elzie, Data Center Technician L3 at Amazon Web Services. Data center operations, network operations, incident response and AWS cloud.">
+  <meta name="theme-color" content="#0b1015" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f5f7f8" media="(prefers-color-scheme: light)">
+  <meta property="og:title" content="Aaron Elzie · Data Center &amp; Cloud Infrastructure">
+  <meta property="og:description" content="Data Center Technician L3 at AWS. Data center operations, networking, incident response and cloud.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="nav-container">
-        <div class="nav-wrapper">
-            <div class="left-side">
-                <div class="nav-link-wrapper active-nav-link">
-                 <a href="index.html">Home</a>
-                </div>
-                <div class="nav-link-wrapper">
-                 <a href="about.html">About</a>
-                </div>
-                <div class="nav-link-wrapper">
-                    <a href="index.html">Projects</a>
-                   </div>
-            </div>
-        <div class="right-side"> 
-            <div class="brand">  
-             <div>AARON ELZIE</div>
-        </div>
-        </div>
-        <div>
-        <img class="background-image" src="images/backwp349.jpg" alt="Background Image">
-        </div>
-    </div>
-    </div>
-<div class="hero-area">
-    <h1 class="hero-title">Aaron Elzie</h1>
-    <h2 class="hero-paragraph">Web Developer</h2>
-</div>
+  <a class="skip" href="#main">Skip to content</a>
 
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Aaron Elzie, back to top">
+        <span class="brand-mark" aria-hidden="true">AE</span>
+        <span class="brand-name">Aaron Elzie</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Menu</span>
+        <span class="bars" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#projects">Projects</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
- <!--Skills Section-->
-    <section id=skills>
-        <div class="skills-container">
-            <div class="skills-top"></div>
-            <h1 class="skills-title">Sk<span>i</span>lls</h1>
-            <div class="skill-icons">
-            <img class="icons8-html" src="images/icons8-html-5-150.png">
-            <img class="icons8-css3" src="images/icons8-css3-150.png">
-            <img class="icons8-javascript" src="images/icons8-javascript-150.png">
-            <img class="icons8-c-sharp" src="images/icons8-c-sharp-logo-2-150.png">
-            <img class="icons8-python" src="images/icons8-python-150.png">
-            <img class="icons8-cplus" src="images/icons8-c++-150.png">
-            <img class="icons8-git" src="images/icons8-git-150.png">
-            </div>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow mono">Data center · Network operations · Cloud</p>
+          <h1>I keep cloud infrastructure <span class="accent">up and running.</span></h1>
+          <p class="lede">I'm Aaron Elzie, a Data Center Technician L3 at Amazon Web Services. I work from the cable and the rack up through the network and the ticket queue: break-fix, incident response, monitoring and escalation.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#experience">See my experience</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/aaron-elzie-3171231b5/" rel="noopener">Connect on LinkedIn</a>
+          </div>
         </div>
+
+        <aside class="status-panel" aria-label="Current status">
+          <div class="panel-head mono">
+            <span>status</span>
+            <span class="live"><span class="led" aria-hidden="true"></span>online</span>
+          </div>
+          <dl class="status-list mono">
+            <div><dt>role</dt><dd>Data Center Technician L3</dd></div>
+            <div><dt>org</dt><dd>Amazon Web Services</dd></div>
+            <div><dt>since</dt><dd>2025</dd></div>
+            <div><dt>cert</dt><dd>AWS Cloud Practitioner</dd></div>
+            <div><dt>studying</dt><dd>Cybersecurity, Purdue</dd></div>
+          </dl>
+          <div class="rack" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </aside>
+      </div>
     </section>
 
- <!--end Skills Section-->
-
- <!--Projects Section-->
-    <section id="projects">
-        <div class="projects-section">
-            <div class="projects-top"></div>
-            <h1 class="projects-title">Projects</h1>
-            <p class="project-text">
-                Here is some of my work I've done in various programming languages.
-            </p>
-        <div class="project">
-            <div class="project-item">
-                    <img class="project-image" src="images/portpic2.png">
-                <div class="hover-item">
-                    <h3 class="ps-title">Project Source</h3>
-                    <div class="project-source-icons">
-                        <a href="https://github.com/aelzie/PasswordGenerator1" class="ps-icon1">
-                            <img class="ps-i" src=images/icons8-github-40.png>
-                        </a>
-                        <a href="#" class="ps-icon2">
-                            <img class="ps-i" src="images/icons8-youtube-40.png">
-                        </a>
-                        <a href="#" class="ps-icon3">
-                            <img class="ps-i" src="images/icons8-website-40.png">
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="project-item">
-                    <img class="project-image" src="images/portpic3.jpg">
-                <div class="hover-item">
-                    <h3 class="ps-title">Project Source</h3>
-                    <div class="project-source-icons">
-                        <a href="https://github.com/aelzie/MusicCRUDApp" class="ps-icon1">
-                            <img class="ps-i" src="images/icons8-github-40.png">
-                        </a>
-                        <a href="#" class="ps-icon2">
-                            <img class="ps-i" src="images/icons8-youtube-40.png">
-                        </a>
-                        <a href="#" class="ps-icon3">
-                            <img class="ps-i" src="images/icons8-website-40.png">
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="project-item">
-                    <img class="project-image" src="images/portpic1.png">
-                <div class="hover-item">
-                    <h3 class="ps-title">Project Source</h3>
-                    <div class="project-source-icons">
-                        <a href="https://github.com/aelzie/Ellabit" class="ps-icon1">
-                            <img class="ps-i" src="images/icons8-github-40.png">
-                        </a>
-                        <a href="#" class="ps-icon2">
-                            <img class="ps-i" src="images/icons8-youtube-40.png">
-                        </a>
-                        <a href="#" class="ps-icon3">
-                            <img class="ps-i" src="images/icons8-website-40.png">
-                        </a>
-                    </div>
-                </div>
-            </div>
-            <div class="project-item">
-                    <img class="project-image" src="images/portpic2.png">
-                <div class="hover-item">
-                    <h3 class="ps-title">Project Source</h3>
-                    <div class="project-source-icons">
-                        <a href="https://github.com/aelzie/Anime-Trivia" class="ps-icon1">
-                            <img class="ps-i" src="images/icons8-github-40.png">
-                        </a>
-                        <a href="#" class="ps-icon2">
-                            <img class="ps-i" src="images/icons8-youtube-40.png">
-                        </a>
-                        <a href="#" class="ps-icon3">
-                            <img class="ps-i" src="images/icons8-website-40.png">
-                        </a>
-                    </div>
-                </div>
-            </div>
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="wrap two-col">
+        <div class="section-label">
+          <p class="mono kicker">01</p>
+          <h2>About</h2>
         </div>
-     </div>
+        <div class="prose">
+          <p>I got into tech the way a lot of people do: wanting to know how things work. It started when I saved up for my first copy of FL Studio and kept wondering how the plugins I was buying were made. That curiosity led me to C++, then to an associate degree in computer science at Blinn College.</p>
+          <p>Along the way I found I care most about the systems underneath the software. I spent two years in network operations at Ezee Fiber Internet handling incidents and NOC workflows, and today I work in AWS data centers as an L3 technician, the escalation point when hardware and network issues need to get solved fast and by the book.</p>
+          <p>I'm now studying cybersecurity at Purdue University, and outside work I run a small business that builds automations for other businesses.</p>
+        </div>
+      </div>
     </section>
 
- <!--end Projects Section-->
-
- <!--Footer-->
- <div class="footer">
-    <div class="inner-footer">
-        <h4 class="footer-text">2022 Aaron Elzie<sup>&#8482;</sup></h4>
-        <div class="icon-container">
-            <a href="https://mail.google.com/mail">
-            <img class="footer-email" src="images/icons8-mail-50.png">
-            </a>
-            <a href="https://www.linkedin.com/in/aaron-elzie-3171231b5/">
-            <img class="footer-linkedin" src="images/icons8-linkedin-circled-50.png">
-            </a>
-            <a href="https://github.com/aelzie">
-            <img class="footer-github" src="images/icons8-github-50.png">
-            </a>
+    <!-- Experience -->
+    <section class="section section-alt" id="experience">
+      <div class="wrap two-col">
+        <div class="section-label">
+          <p class="mono kicker">02</p>
+          <h2>Experience</h2>
         </div>
-    </div>
- </div>
+        <ol class="timeline">
+          <li class="job">
+            <div class="job-head">
+              <div>
+                <h3>Data Center Technician L3</h3>
+                <p class="org">Amazon Web Services</p>
+              </div>
+              <p class="dates mono">2025 – Present</p>
+            </div>
+            <ul class="job-points">
+              <li>Designed and implemented cost-efficient technical solutions that raised supported customer capacity to 97% while keeping service quality and performance steady.</li>
+              <li>Serve as the technical escalation point for cross-functional teams, covering network health monitoring, ticket triage and resolution continuity.</li>
+              <li>Take part in incident response and change management, following defined SOPs and using monitoring tools for rapid detection and escalation.</li>
+              <li>Train and mentor new and existing technicians with hands-on guidance, documentation and knowledge transfer that improve troubleshooting speed and consistency.</li>
+            </ul>
+          </li>
+          <li class="job">
+            <div class="job-head">
+              <div>
+                <h3>Network Operations</h3>
+                <p class="org">Ezee Fiber Internet</p>
+              </div>
+              <p class="dates mono">2023 – 2025</p>
+            </div>
+            <ul class="job-points">
+              <li>Managed project timelines, reducing downtime by 30%.</li>
+              <li>Directed cybersecurity incident response and streamlined NOC workflows in ServiceNow, improving response SLAs and cutting resolution time.</li>
+              <li>Trained new team members on cloud and network incident handling and cybersecurity best practices.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
 
-   <script src="app.js"></script>
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="section-label inline">
+          <p class="mono kicker">03</p>
+          <h2>Skills</h2>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card">
+            <h3><span class="ico" aria-hidden="true">▤</span>Data center operations</h3>
+            <ul class="chips">
+              <li>Break-fix</li><li>Rack-and-stack</li><li>Cabling</li><li>NICs</li><li>ToR switches</li><li>Hardware troubleshooting</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3><span class="ico" aria-hidden="true">⇄</span>Networking</h3>
+            <ul class="chips">
+              <li>TCP/IP</li><li>VLANs</li><li>LAN/WAN</li><li>DNS</li><li>DHCP</li><li>VPN</li><li>Physical &amp; virtual networking</li><li>Cisco CLI</li><li>PuTTY</li><li>Network troubleshooting</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3><span class="ico" aria-hidden="true">☁</span>Cloud</h3>
+            <ul class="chips">
+              <li>AWS EC2</li><li>Cloud cost &amp; monitoring</li><li>AWS Cloud Practitioner</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3><span class="ico" aria-hidden="true">⚠</span>Operations &amp; security</h3>
+            <ul class="chips">
+              <li>Incident response</li><li>Change management</li><li>SOPs</li><li>Monitoring &amp; escalation</li><li>Ticket triage</li><li>Cybersecurity incident response</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3><span class="ico" aria-hidden="true">⌘</span>Tools &amp; operating systems</h3>
+            <ul class="chips">
+              <li>ServiceNow</li><li>Jira</li><li>Salesforce</li><li>Microsoft 365</li><li>Linux</li><li>Ubuntu</li><li>Windows</li>
+            </ul>
+          </article>
+          <article class="skill-card">
+            <h3><span class="ico" aria-hidden="true">&gt;_</span>Scripting &amp; code</h3>
+            <ul class="chips">
+              <li>Python</li><li>JavaScript</li><li>C#</li><li>C++</li><li>HTML/CSS</li><li>Git</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Credentials -->
+    <section class="section section-alt" id="credentials">
+      <div class="wrap two-col">
+        <div class="section-label">
+          <p class="mono kicker">04</p>
+          <h2>Certifications &amp; education</h2>
+        </div>
+        <div class="cred-list">
+          <div class="cred">
+            <p class="cred-type mono">Certification</p>
+            <h3>AWS Certified Cloud Practitioner</h3>
+            <p class="cred-org">Amazon Web Services</p>
+          </div>
+          <div class="cred">
+            <p class="cred-type mono">In progress</p>
+            <h3>Cybersecurity Certificate</h3>
+            <p class="cred-org">Purdue University, dual enrolled</p>
+          </div>
+          <div class="cred">
+            <p class="cred-type mono">2019 – 2021</p>
+            <h3>Associate of Applied Science, Computer Science</h3>
+            <p class="cred-org">Blinn College</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section-label inline">
+          <p class="mono kicker">05</p>
+          <h2>Projects</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature">
+            <p class="mono tag">In progress</p>
+            <h3>Homelab server rack</h3>
+            <p>A mini server rack at home where I practice the same work I do on the job. Next up: backing up an old laptop and repurposing it as a server in the rack.</p>
+          </article>
+          <article class="feature">
+            <p class="mono tag">Business</p>
+            <h3>Automation for small businesses</h3>
+            <p>I run an LLC that builds automations for other businesses, connecting the tools they already use so routine work runs on its own.</p>
+          </article>
+        </div>
+
+        <div class="earlier">
+          <h3 class="earlier-title">Earlier coding work</h3>
+          <p class="earlier-note">Projects from when I was learning to program. They're where my scripting skills come from.</p>
+          <ul class="repo-list">
+            <li>
+              <a href="https://github.com/aelzie/PasswordGenerator1" rel="noopener">Password Generator</a>
+              <span>C# desktop app that generates random passwords.</span>
+            </li>
+            <li>
+              <a href="https://github.com/aelzie/MusicCRUDApp" rel="noopener">Music Library</a>
+              <span>ASP.NET Core app for managing a music collection.</span>
+            </li>
+            <li>
+              <a href="https://github.com/aelzie/Anime-Trivia" rel="noopener">Anime Trivia</a>
+              <span>Browser trivia game in JavaScript with a leaderboard.</span>
+            </li>
+            <li>
+              <a href="https://github.com/aelzie/Ellabit" rel="noopener">Ellabit</a>
+              <span>My fork of an open-source Blazor app for C# coding challenges.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="wrap contact-inner">
+        <p class="mono kicker">06</p>
+        <h2>Let's talk</h2>
+        <p class="lede">Whether it's a role, a project or a question about infrastructure, the fastest way to reach me is LinkedIn.</p>
+        <div class="contact-links">
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/aaron-elzie-3171231b5/" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4v11H3v-11Zm6.5 0h3.8v1.5h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.46h-4v-4.84c0-1.16-.02-2.64-1.61-2.64-1.61 0-1.86 1.26-1.86 2.56v4.92h-4v-11Z"/></svg>
+            LinkedIn
+          </a>
+          <a class="btn btn-ghost" href="https://github.com/aelzie" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+            GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Aaron Elzie</p>
+      <a href="#top" class="mono">back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
 </body>
 </html>
