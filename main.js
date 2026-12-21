@@ -1,5 +1,5 @@
 // Mobile menu, current-section highlight, scroll progress, reveal on scroll,
-// counting numbers, cursor spotlights, typed status panel and footer year.
+// counting numbers, typed status panel and footer year.
 (function () {
   var root = document.documentElement;
   root.classList.add("js");
@@ -102,26 +102,6 @@
       });
     }, { threshold: 0.6 });
     counters.forEach(function (el) { countObserver.observe(el); });
-  }
-
-  // Cursor spotlight on cards, and a glow that follows the cursor in the hero
-  var finePointer = window.matchMedia && window.matchMedia("(pointer: fine)").matches;
-  if (finePointer && !reduce) {
-    document.querySelectorAll(".spot").forEach(function (el) {
-      el.addEventListener("pointermove", function (e) {
-        var r = el.getBoundingClientRect();
-        el.style.setProperty("--mx", (e.clientX - r.left) + "px");
-        el.style.setProperty("--my", (e.clientY - r.top) + "px");
-      });
-    });
-    var hero = document.querySelector(".hero");
-    if (hero) {
-      hero.addEventListener("pointermove", function (e) {
-        var r = hero.getBoundingClientRect();
-        hero.style.setProperty("--hx", (e.clientX - r.left) + "px");
-        hero.style.setProperty("--hy", (e.clientY - r.top) + "px");
-      });
-    }
   }
 
   // Type the status panel values in, one line after another

@@ -168,8 +168,8 @@ ul, ol { margin: 0; padding: 0; }
   border: 1px solid transparent; transition: background .15s ease, border-color .15s ease, color .15s ease;
 }
 .btn svg { width: 18px; height: 18px; fill: currentColor; }
-.btn-primary { background: var(--accent-fill); color: var(--on-accent); box-shadow: 0 0 0 0 var(--accent-glow); transition: background .15s ease, box-shadow .25s ease, transform .15s ease; }
-.btn-primary:hover { background: var(--accent-strong); box-shadow: 0 0 0 6px var(--accent-glow); transform: translateY(-1px); }
+.btn-primary { background: var(--accent-fill); color: var(--on-accent); transition: background .15s ease; }
+.btn-primary:hover { background: var(--accent-strong); }
 .btn-ghost { color: var(--text); border-color: var(--border); background: var(--surface); }
 .btn-ghost:hover { border-color: var(--text-3); }
 
@@ -309,7 +309,7 @@ ul, ol { margin: 0; padding: 0; }
   padding: 3px 8px; border-radius: 5px; margin-bottom: 14px;
 }
 .feature h3 { font-size: 1.2rem; margin-bottom: 10px; }
-.feature p:last-child { color: var(--text-2); }
+.feature > p:not(.tag) { color: var(--text-2); }
 
 .earlier { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--border); }
 .earlier-title { font-size: 1.05rem; }
@@ -347,21 +347,14 @@ ul, ol { margin: 0; padding: 0; }
 .stat-num .count { color: var(--accent); }
 .stat-label { color: var(--text-2); margin-top: 10px; font-size: .95rem; max-width: 30ch; }
 
-/* Interactive cards: cursor spotlight, lift and lime edge on hover */
+/* Interactive cards: a quiet lime edge on hover */
 .spot { position: relative; isolation: isolate; transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease; }
-.spot::after {
-  content: ""; position: absolute; inset: -1px; border-radius: inherit; pointer-events: none; z-index: -1;
-  background: radial-gradient(320px circle at var(--mx, 50%) var(--my, 50%), var(--accent-glow), transparent 60%);
-  opacity: 0; transition: opacity .25s ease;
-}
-.spot:hover { border-color: var(--accent-strong); transform: translateY(-3px); box-shadow: var(--shadow); }
-.spot:hover::after { opacity: 1; }
+.spot:hover { border-color: color-mix(in srgb, var(--accent-strong) 55%, var(--border)); }
 .status-panel.spot:hover { transform: none; }
 @media (prefers-reduced-motion: reduce) { .spot, .spot:hover { transform: none; transition: none; } }
 
 .chips li { transition: border-color .15s ease, color .15s ease, background .15s ease; }
 .skill-card:hover .chips li { border-color: color-mix(in srgb, var(--accent-strong) 45%, var(--border)); }
-.chips li:hover { color: var(--on-accent); background: var(--accent-fill); border-color: var(--accent-fill); }
 
 /* Reveal on scroll: only below-the-fold items, and they start readable */
 .js .reveal.pending { opacity: .35; transform: translateY(18px); }
@@ -372,15 +365,43 @@ ul, ol { margin: 0; padding: 0; }
 .status-list dd.typing::after { content: "▍"; color: var(--accent); margin-left: 2px; animation: caret .8s steps(2) infinite; }
 @keyframes caret { 50% { opacity: 0; } }
 
-/* Hero grid glow that follows the cursor */
-.hero::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: radial-gradient(420px circle at var(--hx, 70%) var(--hy, 30%), var(--accent-glow), transparent 65%);
-  opacity: .55; mix-blend-mode: normal;
-}
 .hero-grid { z-index: 1; }
 
 /* 404 */
 .notfound { min-height: 70vh; display: grid; place-items: center; text-align: center; padding: 64px var(--gutter); }
 .notfound h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 12px 0; }
 .notfound p { color: var(--text-2); margin-bottom: 28px; }
+
+/* Skill icons: inline SVGs */
+.ico svg { width: 18px; height: 18px; display: block; }
+
+/* Homelab status panel */
+.lab-status {
+  margin: 18px 0 0; font-size: 13px; border: 1px solid var(--border); border-radius: 8px;
+  background: var(--bg); overflow: hidden;
+}
+.lab-status div { display: grid; grid-template-columns: 64px 1fr; gap: 12px; padding: 9px 14px; border-bottom: 1px dashed var(--border); }
+.lab-status div:last-child { border-bottom: 0; }
+.lab-status dt { color: var(--text-3); }
+.lab-status dd { margin: 0; color: var(--text); }
+.lab-dot {
+  display: inline-block; width: 7px; height: 7px; border-radius: 50%; margin-right: 7px; vertical-align: 1px;
+  background: var(--led); box-shadow: 0 0 0 3px color-mix(in srgb, var(--led) 22%, transparent);
+}
+
+/* Earlier coding work: structured repo cards */
+.repo-grid { display: grid; gap: 16px; margin-top: 20px; }
+@media (min-width: 760px) { .repo-grid { grid-template-columns: repeat(2, 1fr); } }
+.repo-card {
+  display: flex; flex-direction: column; gap: 10px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 22px;
+}
+.repo-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.repo-card h4 { margin: 0; font-size: 1.02rem; }
+.repo-card h4 a { font-family: var(--mono); font-weight: 500; text-decoration: none; }
+.repo-card h4 a::after { content: " \2197"; color: var(--text-3); font-size: .85em; }
+.repo-card h4 a:hover { text-decoration: underline; }
+.repo-kind { font-size: 12px; color: var(--text-3); white-space: nowrap; }
+.repo-card p { color: var(--text-2); font-size: .95rem; }
+.repo-card .chips { margin-top: auto; padding-top: 6px; }
+.repo-card .chips li { font-size: 12px; padding: 3px 8px; }
